@@ -1,0 +1,6 @@
+{
+  "name": "Nox Stanby",
+  "description": "AMOLED-pure dot-matrix Standby clock and customizable widget display inspired by minimal monochrome hardware.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Nox Stanby</string>
+    <string name="brand_wordmark">NOX STANBY</string>
+    <string name="dream_service_name">Nox Stanby</string>
+    <string name="tile_standby_label">Nox Stanby</string>
+    <string name="tile_standby_subtitle">Standby</string>
+    <string name="notification_listener_label">Nox Stanby Media</string>
+    <string name="channel_standby_name">Standby Dock Alerts</string>
+    <string name="channel_standby_desc">Notifies when a charger connects so you can launch Standby Mode with one tap.</string>
+    <string name="notif_launch_title">Ready for Standby</string>
+    <string name="notif_launch_body">Charger detected. Tap to open Nox Stanby.</string>
+    <string name="notif_launch_body_wireless">Wireless charger detected. Tap to open Nox Stanby.</string>
+    <string name="channel_monitor_name">Charging Monitor</string>
+    <string name="channel_monitor_desc">Low-priority silent notification while optional background charging detection is enabled.</string>
+    <string name="notif_monitor_title">Charging Monitor Active</string>
+    <string name="notif_monitor_body">Listening for wired and wireless charging events.</string>
+    <string name="action_stop">STOP</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_customize">Customize</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="action_enable_standby">ENABLE STANDBY</string>
+    <string name="action_exit_standby">EXIT STANDBY</string>
+    <string name="action_cancel">CANCEL</string>
+    <string name="action_add">ADD</string>
+    <string name="action_grant">GRANT</string>
+    <string name="action_open_settings">OPEN</string>
+    <string name="status_granted">GRANTED</string>
+    <string name="status_optional">OPTIONAL</string>
+    <string name="status_active">ACTIVE</string>
+    <string name="permission_setup_title">PERMISSION SETUP</string>
+    <string name="permission_setup_note">Only essential permissions are requested when you enable each feature. No overlay, accessibility, storage, or background location permissions are used.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_app_logo">Nox Stanby dot matrix clock logo</string>
+    <string name="cd_customize_shortcut">Quick customize clock and widgets</string>
+    <string name="cd_play_pause">Play or pause media</string>
+    <string name="cd_previous_track">Previous track</string>
+    <string name="cd_next_track">Next track</string>
+    <string name="cd_timer_start">Start or pause timer</string>
+    <string name="cd_timer_reset">Reset timer</string>
+    <string name="cd_stopwatch_start">Start or pause stopwatch</string>
+    <string name="cd_stopwatch_reset">Reset stopwatch</string>
+    <string name="cd_lock_touch">Toggle touch lock</string>
+    <string name="cd_night_mode">Toggle Night Mode</string>
+    <string name="cd_delete_widget">Remove widget</string>
+    <string name="cd_charging_status">Charging status indicator</string>
+</resources>
